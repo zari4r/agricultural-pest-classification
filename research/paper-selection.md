@@ -34,4 +34,8 @@ The papers were selected based on the following aspects:
 Currently, this project is in the literature review and research phase.
 
 The selected papers will be studied and compared to identify relevant methods, datasets, and research directions.
+## Original Paper Selection Table
 
+The following table summarizes the final selection of research papers and their roles in this project.
+
+![Research Paper Selection Table](../paper-selection-table.webp.jpg)
